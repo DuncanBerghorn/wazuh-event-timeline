@@ -1,0 +1,3 @@
+utc,source,event,rule
+17:10:49.021,Sysmon/Operational,1,110100
+17:10:49.581,Security,4625,60122
