@@ -8,6 +8,18 @@ I wanted to follow a process launch and a failed sign-in from Windows Server to 
 
 In a VMware lab, I collected Sysmon and Windows Security events through the Wazuh agent and compared the source event IDs with the matching rules.
 
+## Active Directory checks in the same lab
+
+In my Windows Server practice domain, I verified three enabled accounts and checked the analyst account’s group membership. I also checked the following items in the saved lab reports.
+
+| Check | Observed result | What it tells me |
+| --- | --- | --- |
+| DNS | Domain and directory service records resolved | The lab could locate the directory service. |
+| Group Policy | Logging policy enabled | I still needed to check whether events were collected. |
+| Wazuh | Agent active | I could move on to matching the actual records. |
+
+These are results from my own lab. I’ve left out account names and machine identifiers.
+
 ## What I checked
 
 At 17:10:49.021 UTC, Sysmon event 1 matched rule 110100. At 17:10:49.581 UTC, Security event 4625 matched rule 60122.
